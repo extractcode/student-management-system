@@ -27,13 +27,13 @@ public class StudentController {
     }
 
     //read student
-//    @GetMapping("/get/{id}")
-//    public ResponseEntity<Student> getStudent(@PathVariable Long id) {
-//        Student studentResp = studentService.getStudent(id);
-//        return ResponseEntity
-//                .status(HttpStatus.OK)
-//                .body(studentResp);
-//    }
+    @GetMapping("/get/{id}")
+    public ResponseEntity<Student> getStudent(@PathVariable Long id) {
+        Student studentResp = studentService.getStudent(id);
+        return ResponseEntity
+                .status(HttpStatus.OK)
+                .body(studentResp);
+    }
 
     //update student
 

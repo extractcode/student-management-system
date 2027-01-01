@@ -20,8 +20,13 @@ public class StudentService {
         return studentResp;
     }
 
-//    public Student getStudent(Long id){
-//       Optional<Student> studentResp = studentRepository.findById(id);
-//
-//    }
+    public Student getStudent(Long id){
+       Optional<Student> studentResp = studentRepository.findById(id);
+
+       if(studentResp.isPresent()) {
+           return studentResp.get();
+       }
+       return null;
+
+    }
 }
